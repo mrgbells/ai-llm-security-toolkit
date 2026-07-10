@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Test/results output (evidence CSVs from real engagements should not be committed)
+results_*.csv
+probe_results_*.csv
+*_results.csv
+recon_*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
